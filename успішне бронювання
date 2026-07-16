@@ -1,0 +1,27 @@
+function bookTicket() {
+
+    let name = document.getElementById("name").value;
+    let surname = document.getElementById("surname").value;
+
+    if (name === "" || surname === "") {
+        alert("Заповніть усі поля!");
+        return;
+    }
+
+    document.getElementById("message").innerHTML = `
+        <div style="
+            margin-top:20px;
+            padding:15px;
+            background:#d4edda;
+            color:#155724;
+            border:1px solid #28a745;
+            border-radius:10px;
+            text-align:center;
+        ">
+            <h3>✅ Бронювання успішне!</h3>
+            <p>Дякуємо, <strong>${name} ${surname}</strong>.</p>
+            <p>Ваш квиток успішно заброньовано.</p>
+            <p>Бажаємо приємної подорожі! 🚆</p>
+        </div>
+    `;
+}
