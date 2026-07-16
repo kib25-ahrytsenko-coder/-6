@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Доступні рейси</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+    <h1>🚆 Доступні рейси</h1>
+</header>
+
+<nav>
+    <a href="index.html">Головна</a> |
+    <a href="about.html">Про сервіс</a> |
+    <a href="contacts.html">Контакти</a>
+</nav>
+
+<section class="search">
+
+    <h2>Список доступних поїздів</h2>
+
+    <table border="1" width="100%" cellpadding="10">
+        <tr>
+            <th>№ поїзда</th>
+            <th>Маршрут</th>
+            <th>Відправлення</th>
+            <th>Прибуття</th>
+            <th>Ціна</th>
+            <th></th>
+        </tr>
+
+        <tr>
+            <td>091</td>
+            <td>Київ → Львів</td>
+            <td>08:30</td>
+            <td>15:45</td>
+            <td>450 грн</td>
+            <td><button onclick="buy()">Забронювати</button></td>
+        </tr>
+
+        <tr>
+            <td>043</td>
+            <td>Київ → Одеса</td>
+            <td>10:15</td>
+            <td>18:20</td>
+            <td>520 грн</td>
+            <td><button onclick="buy()">Забронювати</button></td>
+        </tr>
+
+        <tr>
+            <td>749</td>
+            <td>Київ → Харків</td>
+            <td>07:20</td>
+            <td>11:55</td>
+            <td>390 грн</td>
+            <td><button onclick="buy()">Забронювати</button></td>
+        </tr>
+
+        <tr>
+            <td>012</td>
+            <td>Львів → Київ</td>
+            <td>17:10</td>
+            <td>00:20</td>
+            <td>470 грн</td>
+            <td><button onclick="buy()">Забронювати</button></td>
+        </tr>
+
+    </table>
+
+</section>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>
