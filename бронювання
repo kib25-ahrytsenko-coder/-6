@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Бронювання квитка</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+    <h1>🚆 Бронювання квитка</h1>
+</header>
+
+<section class="search">
+
+    <h2>Заповніть дані</h2>
+
+    <input type="text" id="name" placeholder="Ім'я">
+
+    <input type="text" id="surname" placeholder="Прізвище">
+
+    <input type="email" id="email" placeholder="Email">
+
+    <select id="wagon">
+        <option>Плацкарт</option>
+        <option>Купе</option>
+        <option>Люкс</option>
+    </select>
+
+    <button onclick="bookTicket()">
+        Забронювати квиток
+    </button>
+
+    <div id="result"></div>
+
+</section>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>
