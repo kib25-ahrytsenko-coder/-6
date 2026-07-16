@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Сервіс купівлі квитків</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+    <h1>🚆 Сервіс купівлі квитків</h1>
+</header>
+
+<section class="search">
+
+<h2>Пошук поїзда</h2>
+
+<input type="text" id="from" placeholder="Звідки">
+
+<input type="text" id="to" placeholder="Куди">
+
+<input type="date" id="date">
+
+<button onclick="searchTrain()">Знайти</button>
+
+</section>
+
+<div id="result"></div>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>
