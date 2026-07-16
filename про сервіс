@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Про сервіс</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+    <h1>🚆 Сервіс купівлі квитків</h1>
+</header>
+
+<nav>
+    <a href="index.html">Головна</a> |
+    <a href="about.html">Про сервіс</a> |
+    <a href="contacts.html">Контакти</a>
+</nav>
+
+<section class="search">
+    <h2>Про наш сервіс</h2>
+
+    <p>
+        Наш сервіс дозволяє швидко знайти залізничні рейси,
+        переглянути інформацію про поїзд та оформити бронювання квитків.
+    </p>
+
+    <h3>Наші переваги</h3>
+
+    <ul>
+        <li>Пошук рейсів</li>
+        <li>Зручне бронювання квитків</li>
+        <li>Швидке оформлення замовлення</li>
+        <li>Доступність 24/7</li>
+    </ul>
+</section>
+
+</body>
+</html>
