@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Контакти</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+    <h1>🚆 Сервіс купівлі квитків</h1>
+</header>
+
+<nav>
+    <a href="index.html">Головна</a> |
+    <a href="about.html">Про сервіс</a> |
+    <a href="contacts.html">Контакти</a>
+</nav>
+
+<section class="search">
+
+<h2>Контакти</h2>
+
+<p><strong>Телефон:</strong> +380 44 123 45 67</p>
+
+<p><strong>Email:</strong> info@tickets.ua</p>
+
+<p><strong>Адреса:</strong> м. Київ, вул. Прикладна, 1</p>
+
+<h3>Графік роботи</h3>
+
+<p>Пн–Пт: 08:00–20:00</p>
+
+<p>Сб–Нд: 09:00–18:00</p>
+
+</section>
+
+</body>
+</html>
